@@ -1,0 +1,69 @@
+name: Publish Release Asset
+
+on:
+  workflow_dispatch:
+    inputs:
+      file_id:
+        description: "Google Drive file ID"
+        required: true
+        type: string
+      expected_sha256:
+        description: "Expected SHA-256 checksum"
+        required: true
+        type: string
+      release_id:
+        description: "GitHub Release numeric ID"
+        required: true
+        type: string
+      asset_name:
+        description: "Release asset filename"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  upload-asset:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Install gdown
+        run: python3 -m pip install --quiet --upgrade gdown
+
+      - name: Download asset from Google Drive
+        env:
+          FILE_ID: ${{ inputs.file_id }}
+          ASSET_NAME: ${{ inputs.asset_name }}
+        run: |
+          set -euo pipefail
+          gdown --id "$FILE_ID" -O "$ASSET_NAME"
+          ls -lh "$ASSET_NAME"
+
+      - name: Verify SHA-256 integrity
+        env:
+          EXPECTED_SHA256: ${{ inputs.expected_sha256 }}
+          ASSET_NAME: ${{ inputs.asset_name }}
+        run: |
+          set -euo pipefail
+          echo "${EXPECTED_SHA256}  ${ASSET_NAME}" | sha256sum -c -
+
+      - name: Upload asset to GitHub Release and publish
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELEASE_ID: ${{ inputs.release_id }}
+          ASSET_NAME: ${{ inputs.asset_name }}
+        run: |
+          set -euo pipefail
+          curl -fS --http1.1 -X POST \
+            -H "Authorization: Bearer ${GITHUB_TOKEN}" \
+            -H "Accept: application/vnd.github+json" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            -H "Content-Type: video/mp4" \
+            --data-binary @"${ASSET_NAME}" \
+            "https://uploads.github.com/repos/${GITHUB_REPOSITORY}/releases/${RELEASE_ID}/assets?name=${ASSET_NAME}" \
+            -o upload_response.json
+          jq '{id, name, size, state, browser_download_url}' upload_response.json
+
+          gh api -X PATCH "repos/${GITHUB_REPOSITORY}/releases/${RELEASE_ID}" \
+            -F draft=false \
+            --jq '{id, tag_name, draft, html_url, assets: [.assets[] | {name, size, state}]}'
