@@ -36,7 +36,7 @@ jobs:
           ASSET_NAME: ${{ inputs.asset_name }}
         run: |
           set -euo pipefail
-          gdown --id "$FILE_ID" -O "$ASSET_NAME"
+          gdown "$FILE_ID" -O "$ASSET_NAME"
           ls -lh "$ASSET_NAME"
 
       - name: Verify SHA-256 integrity
