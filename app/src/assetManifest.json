@@ -1,0 +1,1862 @@
+{
+  "beach_shine": {
+    "h": 137,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/backgrounds_and_props/spr_lw_beach_bg_shine.png",
+    "type": "single",
+    "w": 148
+  },
+  "beach_sunset": {
+    "h": 241,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/backgrounds_and_props/spr_lw_beach_bg_sunset.png",
+    "type": "single",
+    "w": 406
+  },
+  "beach_tree_overlay": {
+    "h": 62,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/backgrounds_and_props/spr_lw_beach_bg_tree_overlay.png",
+    "type": "single",
+    "w": 398
+  },
+  "berdly_ice": {
+    "h": 82,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/berdly_ice_and_battle/spr_berdly_ice.png",
+    "type": "single",
+    "w": 54
+  },
+  "board_b1tree_l": {
+    "frames": [
+      "extra/chapter3/sprites/spr_board_b1tree_left/spr_board_b1tree_left_00.png",
+      "extra/chapter3/sprites/spr_board_b1tree_left/spr_board_b1tree_left_01.png",
+      "extra/chapter3/sprites/spr_board_b1tree_left/spr_board_b1tree_left_02.png",
+      "extra/chapter3/sprites/spr_board_b1tree_left/spr_board_b1tree_left_03.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 16
+  },
+  "board_b1tree_r": {
+    "frames": [
+      "extra/chapter3/sprites/spr_board_b1tree_right/spr_board_b1tree_right_00.png",
+      "extra/chapter3/sprites/spr_board_b1tree_right/spr_board_b1tree_right_01.png",
+      "extra/chapter3/sprites/spr_board_b1tree_right/spr_board_b1tree_right_02.png",
+      "extra/chapter3/sprites/spr_board_b1tree_right/spr_board_b1tree_right_03.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 16
+  },
+  "board_b2tree_l": {
+    "frames": [
+      "extra/chapter3/sprites/spr_board_b2tree_left/spr_board_b2tree_left_00.png",
+      "extra/chapter3/sprites/spr_board_b2tree_left/spr_board_b2tree_left_01.png",
+      "extra/chapter3/sprites/spr_board_b2tree_left/spr_board_b2tree_left_02.png",
+      "extra/chapter3/sprites/spr_board_b2tree_left/spr_board_b2tree_left_03.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 16
+  },
+  "board_b2tree_r": {
+    "frames": [
+      "extra/chapter3/sprites/spr_board_b2tree_right/spr_board_b2tree_right_00.png",
+      "extra/chapter3/sprites/spr_board_b2tree_right/spr_board_b2tree_right_01.png",
+      "extra/chapter3/sprites/spr_board_b2tree_right/spr_board_b2tree_right_02.png",
+      "extra/chapter3/sprites/spr_board_b2tree_right/spr_board_b2tree_right_03.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 16
+  },
+  "board_bigdoor_glow": {
+    "frames": [
+      "extra/chapter3/sprites/spr_board_bigdoor_glow/spr_board_bigdoor_glow_00.png",
+      "extra/chapter3/sprites/spr_board_bigdoor_glow/spr_board_bigdoor_glow_01.png",
+      "extra/chapter3/sprites/spr_board_bigdoor_glow/spr_board_bigdoor_glow_02.png",
+      "extra/chapter3/sprites/spr_board_bigdoor_glow/spr_board_bigdoor_glow_03.png"
+    ],
+    "h": 32,
+    "type": "anim",
+    "w": 32
+  },
+  "board_blue_bird": {
+    "frames": [
+      "extra/chapter3/sprites/spr_board_blue_bird/spr_board_blue_bird_00.png",
+      "extra/chapter3/sprites/spr_board_blue_bird/spr_board_blue_bird_01.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 24
+  },
+  "board_blue_bird_hurt": {
+    "frames": [
+      "extra/chapter3/sprites/spr_board_blue_bird_hurt/spr_board_blue_bird_hurt_00.png",
+      "extra/chapter3/sprites/spr_board_blue_bird_hurt/spr_board_blue_bird_hurt_01.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 24
+  },
+  "board_bridge": {
+    "h": 38,
+    "src": "extra/chapter3/sprites/spr_board_bridge.png",
+    "type": "single",
+    "w": 32
+  },
+  "board_cactus_cold": {
+    "frames": [
+      "extra/chapter3/sprites/spr_board_cactus_cold/spr_board_cactus_cold_00.png",
+      "extra/chapter3/sprites/spr_board_cactus_cold/spr_board_cactus_cold_01.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 16
+  },
+  "board_chest": {
+    "frames": [
+      "extra/chapter3/sprites/spr_board_chest/spr_board_chest_00.png",
+      "extra/chapter3/sprites/spr_board_chest/spr_board_chest_01.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 16
+  },
+  "board_deer_d": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_deer_downsprite/spr_board_deer_downsprite_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_deer_downsprite/spr_board_deer_downsprite_01.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 16
+  },
+  "board_deer_l": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_deer_leftsprite/spr_board_deer_leftsprite_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_deer_leftsprite/spr_board_deer_leftsprite_01.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 16
+  },
+  "board_deer_r": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_deer_rightsprite/spr_board_deer_rightsprite_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_deer_rightsprite/spr_board_deer_rightsprite_01.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 16
+  },
+  "board_deer_u": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_deer_upsprite/spr_board_deer_upsprite_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_deer_upsprite/spr_board_deer_upsprite_01.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 16
+  },
+  "board_flake": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_snowflake/spr_board_snowflake_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_snowflake/spr_board_snowflake_01.png"
+    ],
+    "h": 5,
+    "type": "anim",
+    "w": 5
+  },
+  "board_heart": {
+    "h": 7,
+    "src": "extra/chapter3/sprites/spr_board_heart.png",
+    "type": "single",
+    "w": 7
+  },
+  "board_iceblock": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_pushableblock_ice/spr_board_pushableblock_ice_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_pushableblock_ice/spr_board_pushableblock_ice_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_pushableblock_ice/spr_board_pushableblock_ice_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_pushableblock_ice/spr_board_pushableblock_ice_03.png"
+    ],
+    "h": 32,
+    "type": "anim",
+    "w": 32
+  },
+  "board_icedoor": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_b2s_icedoor/spr_board_b2s_icedoor_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_b2s_icedoor/spr_board_b2s_icedoor_01.png"
+    ],
+    "h": 31,
+    "type": "anim",
+    "w": 48
+  },
+  "board_icekey": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_ui_icekey/spr_board_ui_icekey_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_ui_icekey/spr_board_ui_icekey_01.png"
+    ],
+    "h": 8,
+    "type": "anim",
+    "w": 8
+  },
+  "board_key": {
+    "frames": [
+      "extra/chapter3/sprites/spr_board_key/spr_board_key_00.png",
+      "extra/chapter3/sprites/spr_board_key/spr_board_key_01.png",
+      "extra/chapter3/sprites/spr_board_key/spr_board_key_02.png",
+      "extra/chapter3/sprites/spr_board_key/spr_board_key_03.png",
+      "extra/chapter3/sprites/spr_board_key/spr_board_key_04.png",
+      "extra/chapter3/sprites/spr_board_key/spr_board_key_05.png",
+      "extra/chapter3/sprites/spr_board_key/spr_board_key_06.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 16
+  },
+  "board_kris_d": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_kris_walk_down/spr_board_kris_walk_down_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_kris_walk_down/spr_board_kris_walk_down_01.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 16
+  },
+  "board_kris_dead": {
+    "h": 16,
+    "src": "extra/chapter3/sprites/spr_board_kris_dead.png",
+    "type": "single",
+    "w": 16
+  },
+  "board_kris_itemget": {
+    "h": 16,
+    "src": "extra/chapter3/sprites/spr_board_kris_itemget.png",
+    "type": "single",
+    "w": 17
+  },
+  "board_kris_l": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_kris_walk_left/spr_board_kris_walk_left_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_kris_walk_left/spr_board_kris_walk_left_01.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 16
+  },
+  "board_kris_r": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_kris_walk_right/spr_board_kris_walk_right_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_kris_walk_right/spr_board_kris_walk_right_01.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 16
+  },
+  "board_kris_strike_d": {
+    "frames": [
+      "extra/chapter3/sprites/spr_board_kris_strike_down/spr_board_kris_strike_down_00.png",
+      "extra/chapter3/sprites/spr_board_kris_strike_down/spr_board_kris_strike_down_01.png",
+      "extra/chapter3/sprites/spr_board_kris_strike_down/spr_board_kris_strike_down_02.png"
+    ],
+    "h": 32,
+    "type": "anim",
+    "w": 16
+  },
+  "board_kris_strike_l": {
+    "frames": [
+      "extra/chapter3/sprites/spr_board_kris_strike_left/spr_board_kris_strike_left_00.png",
+      "extra/chapter3/sprites/spr_board_kris_strike_left/spr_board_kris_strike_left_01.png",
+      "extra/chapter3/sprites/spr_board_kris_strike_left/spr_board_kris_strike_left_02.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 32
+  },
+  "board_kris_strike_r": {
+    "frames": [
+      "extra/chapter3/sprites/spr_board_kris_strike_right/spr_board_kris_strike_right_00.png",
+      "extra/chapter3/sprites/spr_board_kris_strike_right/spr_board_kris_strike_right_01.png",
+      "extra/chapter3/sprites/spr_board_kris_strike_right/spr_board_kris_strike_right_02.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 32
+  },
+  "board_kris_strike_u": {
+    "frames": [
+      "extra/chapter3/sprites/spr_board_kris_strike_up/spr_board_kris_strike_up_00.png",
+      "extra/chapter3/sprites/spr_board_kris_strike_up/spr_board_kris_strike_up_01.png",
+      "extra/chapter3/sprites/spr_board_kris_strike_up/spr_board_kris_strike_up_02.png"
+    ],
+    "h": 32,
+    "type": "anim",
+    "w": 16
+  },
+  "board_kris_u": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_kris_walk_up/spr_board_kris_walk_up_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_kris_walk_up/spr_board_kris_walk_up_01.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 16
+  },
+  "board_manhole": {
+    "h": 16,
+    "src": "extra/chapter3/sprites/spr_board_b3manhole.png",
+    "type": "single",
+    "w": 16
+  },
+  "board_mazewall": {
+    "h": 32,
+    "src": "extra/chapter3/sprites/spr_board_mazewall.png",
+    "type": "single",
+    "w": 32
+  },
+  "board_mazewater": {
+    "frames": [
+      "extra/chapter3/sprites/spr_board_mazewater/spr_board_mazewater_00.png",
+      "extra/chapter3/sprites/spr_board_mazewater/spr_board_mazewater_01.png"
+    ],
+    "h": 32,
+    "type": "anim",
+    "w": 32
+  },
+  "board_raft": {
+    "h": 16,
+    "src": "extra/chapter3/sprites/spr_board_raft.png",
+    "type": "single",
+    "w": 16
+  },
+  "board_ralsei_dead": {
+    "h": 16,
+    "src": "extra/chapter3/sprites/spr_board_ralsei_dead.png",
+    "type": "single",
+    "w": 16
+  },
+  "board_shelter": {
+    "frames": [
+      "extra/chapter3/sprites/spr_board_shelterdoors/spr_board_shelterdoors_00.png",
+      "extra/chapter3/sprites/spr_board_shelterdoors/spr_board_shelterdoors_01.png",
+      "extra/chapter3/sprites/spr_board_shelterdoors/spr_board_shelterdoors_02.png",
+      "extra/chapter3/sprites/spr_board_shelterdoors/spr_board_shelterdoors_03.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 32
+  },
+  "board_susie_dead": {
+    "h": 16,
+    "src": "extra/chapter3/sprites/spr_board_susie_dead.png",
+    "type": "single",
+    "w": 16
+  },
+  "board_sword": {
+    "h": 8,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_ui_sword.png",
+    "type": "single",
+    "w": 8
+  },
+  "board_tenna": {
+    "frames": [
+      "extra/chapter3/sprites/spr_board_npc_tenna/spr_board_npc_tenna_00.png",
+      "extra/chapter3/sprites/spr_board_npc_tenna/spr_board_npc_tenna_01.png"
+    ],
+    "h": 32,
+    "type": "anim",
+    "w": 16
+  },
+  "board_title_sword": {
+    "h": 124,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_game_title_sword.png",
+    "type": "single",
+    "w": 49
+  },
+  "board_tree_dead": {
+    "frames": [
+      "extra/chapter3/sprites/spr_board_tree_dead/spr_board_tree_dead_00.png",
+      "extra/chapter3/sprites/spr_board_tree_dead/spr_board_tree_dead_01.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 16
+  },
+  "board_tree_withered": {
+    "h": 16,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_board_tree_withered.png",
+    "type": "single",
+    "w": 16
+  },
+  "board_waterfall": {
+    "frames": [
+      "extra/chapter3/sprites/spr_board_waterfall/spr_board_waterfall_00.png",
+      "extra/chapter3/sprites/spr_board_waterfall/spr_board_waterfall_01.png",
+      "extra/chapter3/sprites/spr_board_waterfall/spr_board_waterfall_02.png",
+      "extra/chapter3/sprites/spr_board_waterfall/spr_board_waterfall_03.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 16
+  },
+  "board_watertile": {
+    "frames": [
+      "extra/chapter3/sprites/spr_board_watertileanim/spr_board_watertileanim_00.png",
+      "extra/chapter3/sprites/spr_board_watertileanim/spr_board_watertileanim_01.png",
+      "extra/chapter3/sprites/spr_board_watertileanim/spr_board_watertileanim_02.png",
+      "extra/chapter3/sprites/spr_board_watertileanim/spr_board_watertileanim_03.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 16
+  },
+  "ch3_controller": {
+    "h": 10,
+    "src": "extra/chapter3/sprites/spr_ch3_controller.png",
+    "type": "single",
+    "w": 5
+  },
+  "ch3_controller_lay": {
+    "h": 10,
+    "src": "extra/chapter3/sprites/spr_ch3_controller_laydown.png",
+    "type": "single",
+    "w": 5
+  },
+  "ch4_eyeflash": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/kris_sleepless_and_actions/spr_kris_eyeflash/spr_kris_eyeflash_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/kris_sleepless_and_actions/spr_kris_eyeflash/spr_kris_eyeflash_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/kris_sleepless_and_actions/spr_kris_eyeflash/spr_kris_eyeflash_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/kris_sleepless_and_actions/spr_kris_eyeflash/spr_kris_eyeflash_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/kris_sleepless_and_actions/spr_kris_eyeflash/spr_kris_eyeflash_04.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/kris_sleepless_and_actions/spr_kris_eyeflash/spr_kris_eyeflash_05.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/kris_sleepless_and_actions/spr_kris_eyeflash/spr_kris_eyeflash_06.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/kris_sleepless_and_actions/spr_kris_eyeflash/spr_kris_eyeflash_07.png"
+    ],
+    "h": 13,
+    "type": "anim",
+    "w": 13
+  },
+  "ch4_hair_both": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_hair_both_loop_side_b/spr_kris_noelle_hair_both_loop_side_b_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_hair_both_loop_side_b/spr_kris_noelle_hair_both_loop_side_b_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_hair_both_loop_side_b/spr_kris_noelle_hair_both_loop_side_b_02.png"
+    ],
+    "type": "anim"
+  },
+  "ch4_hand_alt": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_hand_on_hand_side_b_alt/spr_kris_noelle_sit_hand_on_hand_side_b_alt_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_hand_on_hand_side_b_alt/spr_kris_noelle_sit_hand_on_hand_side_b_alt_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_hand_on_hand_side_b_alt/spr_kris_noelle_sit_hand_on_hand_side_b_alt_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_hand_on_hand_side_b_alt/spr_kris_noelle_sit_hand_on_hand_side_b_alt_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_hand_on_hand_side_b_alt/spr_kris_noelle_sit_hand_on_hand_side_b_alt_04.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_hand_on_hand_side_b_alt/spr_kris_noelle_sit_hand_on_hand_side_b_alt_05.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_hand_on_hand_side_b_alt/spr_kris_noelle_sit_hand_on_hand_side_b_alt_06.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_hand_on_hand_side_b_alt/spr_kris_noelle_sit_hand_on_hand_side_b_alt_07.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_hand_on_hand_side_b_alt/spr_kris_noelle_sit_hand_on_hand_side_b_alt_08.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_hand_on_hand_side_b_alt/spr_kris_noelle_sit_hand_on_hand_side_b_alt_09.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_hand_on_hand_side_b_alt/spr_kris_noelle_sit_hand_on_hand_side_b_alt_10.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_hand_on_hand_side_b_alt/spr_kris_noelle_sit_hand_on_hand_side_b_alt_11.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_hand_on_hand_side_b_alt/spr_kris_noelle_sit_hand_on_hand_side_b_alt_12.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_hand_on_hand_side_b_alt/spr_kris_noelle_sit_hand_on_hand_side_b_alt_13.png"
+    ],
+    "type": "anim"
+  },
+  "ch4_hand_on_hand": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_hand_on_hand_side_b/spr_kris_noelle_sit_hand_on_hand_side_b_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_hand_on_hand_side_b/spr_kris_noelle_sit_hand_on_hand_side_b_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_hand_on_hand_side_b/spr_kris_noelle_sit_hand_on_hand_side_b_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_hand_on_hand_side_b/spr_kris_noelle_sit_hand_on_hand_side_b_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_hand_on_hand_side_b/spr_kris_noelle_sit_hand_on_hand_side_b_04.png"
+    ],
+    "h": 49,
+    "type": "anim",
+    "w": 66
+  },
+  "ch4_reach": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_reach_side_b/spr_kris_noelle_sit_reach_side_b_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_reach_side_b/spr_kris_noelle_sit_reach_side_b_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_reach_side_b/spr_kris_noelle_sit_reach_side_b_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_reach_side_b/spr_kris_noelle_sit_reach_side_b_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_reach_side_b/spr_kris_noelle_sit_reach_side_b_04.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_reach_side_b/spr_kris_noelle_sit_reach_side_b_05.png"
+    ],
+    "h": 49,
+    "type": "anim",
+    "w": 66
+  },
+  "ch4_rose": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_rose/spr_rose_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_rose/spr_rose_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_rose/spr_rose_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_rose/spr_rose_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_rose/spr_rose_04.png"
+    ],
+    "h": 121,
+    "type": "anim",
+    "w": 127
+  },
+  "ch4_shaking_hand": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_shaking_hand_side_b/spr_kris_noelle_sit_shaking_hand_side_b_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_shaking_hand_side_b/spr_kris_noelle_sit_shaking_hand_side_b_01.png"
+    ],
+    "h": 42,
+    "type": "anim",
+    "w": 32
+  },
+  "ch4_sit": {
+    "h": 56,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_noelle_sit_side_b.png",
+    "type": "single",
+    "w": 112
+  },
+  "ch4_sleepless_red": {
+    "h": 38,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/kris_sleepless_and_actions/spr_kris_sleepless_cover_red.png",
+    "type": "single",
+    "w": 35
+  },
+  "ch4_trash_dmg": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_trashcan_damage_side_b/spr_trashcan_damage_side_b_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_trashcan_damage_side_b/spr_trashcan_damage_side_b_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_trashcan_damage_side_b/spr_trashcan_damage_side_b_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_trashcan_damage_side_b/spr_trashcan_damage_side_b_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_trashcan_damage_side_b/spr_trashcan_damage_side_b_04.png"
+    ],
+    "h": 24,
+    "type": "anim",
+    "w": 20
+  },
+  "ch4_trash_kick": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_trashcan_kick_side_b/spr_kris_trashcan_kick_side_b_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_trashcan_kick_side_b/spr_kris_trashcan_kick_side_b_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_trashcan_kick_side_b/spr_kris_trashcan_kick_side_b_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_trashcan_kick_side_b/spr_kris_trashcan_kick_side_b_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/noelle_room_sideb_cutscene/spr_kris_trashcan_kick_side_b/spr_kris_trashcan_kick_side_b_04.png"
+    ],
+    "h": 33,
+    "type": "anim",
+    "w": 24
+  },
+  "ch7_prompt": {
+    "h": 32,
+    "src": "extra/chapter5/sprites/spr_chapter_insert_prompt_letters.png",
+    "type": "single",
+    "w": 190
+  },
+  "church_piano_kris": {
+    "frames": [
+      "extra/chapter4/sprites/spr_dw_church_piano_w_kris/spr_dw_church_piano_w_kris_00.png",
+      "extra/chapter4/sprites/spr_dw_church_piano_w_kris/spr_dw_church_piano_w_kris_01.png",
+      "extra/chapter4/sprites/spr_dw_church_piano_w_kris/spr_dw_church_piano_w_kris_02.png",
+      "extra/chapter4/sprites/spr_dw_church_piano_w_kris/spr_dw_church_piano_w_kris_03.png"
+    ],
+    "h": 41,
+    "type": "anim",
+    "w": 45
+  },
+  "church_win": {
+    "h": 360,
+    "src": "extra/chapter4/sprites/spr_dw_church_window_huge.png",
+    "type": "single",
+    "w": 160
+  },
+  "church_win_brk": {
+    "h": 72,
+    "src": "extra/chapter4/sprites/spr_dw_church_window_broken.png",
+    "type": "single",
+    "w": 31
+  },
+  "console_dark_glow": {
+    "h": 46,
+    "src": "extra/chapter3/sprites/spr_dw_console_room_dark_glow.png",
+    "type": "single",
+    "w": 312
+  },
+  "console_room_dark": {
+    "h": 520,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/bg_console_room_dark.png",
+    "type": "single",
+    "w": 1000
+  },
+  "cyber_city": {
+    "h": 526,
+    "src": "extra/chapter2/sprites/spr_cyber_coaster_bg_cityscape.png",
+    "type": "single",
+    "w": 404
+  },
+  "cyber_sky": {
+    "h": 142,
+    "src": "extra/chapter2/sprites/spr_cyber_starry_sky.png",
+    "type": "single",
+    "w": 200
+  },
+  "cyber_tree_glow": {
+    "frames": [
+      "extra/chapter2/sprites/spr_cyber_tree_glow/spr_cyber_tree_glow_00.png",
+      "extra/chapter2/sprites/spr_cyber_tree_glow/spr_cyber_tree_glow_01.png",
+      "extra/chapter2/sprites/spr_cyber_tree_glow/spr_cyber_tree_glow_02.png",
+      "extra/chapter2/sprites/spr_cyber_tree_glow/spr_cyber_tree_glow_03.png",
+      "extra/chapter2/sprites/spr_cyber_tree_glow/spr_cyber_tree_glow_04.png",
+      "extra/chapter2/sprites/spr_cyber_tree_glow/spr_cyber_tree_glow_05.png"
+    ],
+    "h": 80,
+    "type": "anim",
+    "w": 60
+  },
+  "downing_1": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_1/spr_ch5_LW20W_downing_1_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_1/spr_ch5_LW20W_downing_1_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_1/spr_ch5_LW20W_downing_1_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_1/spr_ch5_LW20W_downing_1_03.png"
+    ],
+    "h": 47,
+    "type": "anim",
+    "w": 38
+  },
+  "downing_10": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_10/spr_ch5_LW20W_downing_10_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_10/spr_ch5_LW20W_downing_10_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_10/spr_ch5_LW20W_downing_10_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_10/spr_ch5_LW20W_downing_10_03.png"
+    ],
+    "h": 47,
+    "type": "anim",
+    "w": 38
+  },
+  "downing_15": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_15/spr_ch5_LW20W_downing_15_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_15/spr_ch5_LW20W_downing_15_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_15/spr_ch5_LW20W_downing_15_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_15/spr_ch5_LW20W_downing_15_03.png"
+    ],
+    "h": 47,
+    "type": "anim",
+    "w": 38
+  },
+  "downing_20": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_20/spr_ch5_LW20W_downing_20_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_20/spr_ch5_LW20W_downing_20_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_20/spr_ch5_LW20W_downing_20_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_20/spr_ch5_LW20W_downing_20_03.png"
+    ],
+    "h": 47,
+    "type": "anim",
+    "w": 38
+  },
+  "downing_25": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_25/spr_ch5_LW20W_downing_25_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_25/spr_ch5_LW20W_downing_25_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_25/spr_ch5_LW20W_downing_25_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_25/spr_ch5_LW20W_downing_25_03.png"
+    ],
+    "h": 47,
+    "type": "anim",
+    "w": 38
+  },
+  "downing_30": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_30/spr_ch5_LW20W_downing_30_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_30/spr_ch5_LW20W_downing_30_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_30/spr_ch5_LW20W_downing_30_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_30/spr_ch5_LW20W_downing_30_03.png"
+    ],
+    "h": 47,
+    "type": "anim",
+    "w": 38
+  },
+  "downing_35": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_35/spr_ch5_LW20W_downing_35_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_35/spr_ch5_LW20W_downing_35_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_35/spr_ch5_LW20W_downing_35_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_35/spr_ch5_LW20W_downing_35_03.png"
+    ],
+    "h": 47,
+    "type": "anim",
+    "w": 38
+  },
+  "downing_40": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_40/spr_ch5_LW20W_downing_40_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_40/spr_ch5_LW20W_downing_40_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_40/spr_ch5_LW20W_downing_40_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_40/spr_ch5_LW20W_downing_40_03.png"
+    ],
+    "h": 47,
+    "type": "anim",
+    "w": 38
+  },
+  "downing_45": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_45/spr_ch5_LW20W_downing_45_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_45/spr_ch5_LW20W_downing_45_01.png"
+    ],
+    "h": 47,
+    "type": "anim",
+    "w": 50
+  },
+  "downing_48": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_48/spr_ch5_LW20W_downing_48_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_48/spr_ch5_LW20W_downing_48_01.png"
+    ],
+    "h": 47,
+    "type": "anim",
+    "w": 50
+  },
+  "downing_5": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_5/spr_ch5_LW20W_downing_5_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_5/spr_ch5_LW20W_downing_5_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_5/spr_ch5_LW20W_downing_5_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_5/spr_ch5_LW20W_downing_5_03.png"
+    ],
+    "h": 47,
+    "type": "anim",
+    "w": 38
+  },
+  "downing_50": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_50/spr_ch5_LW20W_downing_50_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_50/spr_ch5_LW20W_downing_50_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_50/spr_ch5_LW20W_downing_50_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_50/spr_ch5_LW20W_downing_50_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_50/spr_ch5_LW20W_downing_50_04.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_50/spr_ch5_LW20W_downing_50_05.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_50/spr_ch5_LW20W_downing_50_06.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_50/spr_ch5_LW20W_downing_50_07.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_50/spr_ch5_LW20W_downing_50_08.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_50/spr_ch5_LW20W_downing_50_09.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_50/spr_ch5_LW20W_downing_50_10.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_50/spr_ch5_LW20W_downing_50_11.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_50/spr_ch5_LW20W_downing_50_12.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/lw20w_downing_sequence/spr_ch5_LW20W_downing_50/spr_ch5_LW20W_downing_50_13.png"
+    ],
+    "h": 15,
+    "type": "anim",
+    "w": 60
+  },
+  "face_beach": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_beach/spr_face_n_matome_beach_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_beach/spr_face_n_matome_beach_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_beach/spr_face_n_matome_beach_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_beach/spr_face_n_matome_beach_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_beach/spr_face_n_matome_beach_04.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_beach/spr_face_n_matome_beach_05.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_beach/spr_face_n_matome_beach_06.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_beach/spr_face_n_matome_beach_07.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_beach/spr_face_n_matome_beach_08.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_beach/spr_face_n_matome_beach_09.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_beach/spr_face_n_matome_beach_10.png"
+    ],
+    "h": 62,
+    "type": "anim",
+    "w": 54
+  },
+  "face_ext": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_extended/spr_face_n_matome_extended_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_extended/spr_face_n_matome_extended_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_extended/spr_face_n_matome_extended_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_extended/spr_face_n_matome_extended_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_extended/spr_face_n_matome_extended_04.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_extended/spr_face_n_matome_extended_05.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_extended/spr_face_n_matome_extended_06.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_extended/spr_face_n_matome_extended_07.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_extended/spr_face_n_matome_extended_08.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_extended/spr_face_n_matome_extended_09.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_extended/spr_face_n_matome_extended_10.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_extended/spr_face_n_matome_extended_11.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_extended/spr_face_n_matome_extended_12.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_extended/spr_face_n_matome_extended_13.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_extended/spr_face_n_matome_extended_14.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_extended/spr_face_n_matome_extended_15.png"
+    ],
+    "h": 62,
+    "type": "anim",
+    "w": 54
+  },
+  "face_water": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_water/spr_face_n_matome_water_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_water/spr_face_n_matome_water_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_water/spr_face_n_matome_water_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_water/spr_face_n_matome_water_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_water/spr_face_n_matome_water_04.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_water/spr_face_n_matome_water_05.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_water/spr_face_n_matome_water_06.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_water/spr_face_n_matome_water_07.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_face_n_matome_water/spr_face_n_matome_water_08.png"
+    ],
+    "h": 57,
+    "type": "anim",
+    "w": 53
+  },
+  "ferris_dw": {
+    "h": 480,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/bg_dw_noelle_ferris_wheel.png",
+    "type": "single",
+    "w": 1586
+  },
+  "flowers_daisies": {
+    "frames": [
+      "extra/chapter5/sprites/spr_festival_flowers_daisies/spr_festival_flowers_daisies_00.png",
+      "extra/chapter5/sprites/spr_festival_flowers_daisies/spr_festival_flowers_daisies_01.png"
+    ],
+    "h": 30,
+    "type": "anim",
+    "w": 29
+  },
+  "flowers_hydrangea": {
+    "frames": [
+      "extra/chapter5/sprites/spr_festival_flowers_hydrangea/spr_festival_flowers_hydrangea_00.png",
+      "extra/chapter5/sprites/spr_festival_flowers_hydrangea/spr_festival_flowers_hydrangea_01.png"
+    ],
+    "h": 37,
+    "type": "anim",
+    "w": 58
+  },
+  "flowers_tulips": {
+    "frames": [
+      "extra/chapter5/sprites/spr_festival_flowers_tulips/spr_festival_flowers_tulips_00.png",
+      "extra/chapter5/sprites/spr_festival_flowers_tulips/spr_festival_flowers_tulips_01.png"
+    ],
+    "h": 31,
+    "type": "anim",
+    "w": 51
+  },
+  "fountain1": {
+    "h": 120,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/bg_fountain1.png",
+    "type": "single",
+    "w": 120
+  },
+  "gameshow_console": {
+    "h": 45,
+    "src": "extra/chapter3/sprites/spr_gameshow_console.png",
+    "type": "single",
+    "w": 99
+  },
+  "gerson_note": {
+    "h": 44,
+    "src": "extra/chapter4/sprites/spr_gerson_musical_note.png",
+    "type": "single",
+    "w": 47
+  },
+  "gerson_note2": {
+    "h": 24,
+    "src": "extra/chapter4/sprites/spr_gerson_musical_note2.png",
+    "type": "single",
+    "w": 24
+  },
+  "heart": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spells_vfx_and_ui/spr_heart/spr_heart_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spells_vfx_and_ui/spr_heart/spr_heart_01.png"
+    ],
+    "h": 16,
+    "type": "anim",
+    "w": 16
+  },
+  "heart_centered": {
+    "h": 15,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spells_vfx_and_ui/spr_heart_centered.png",
+    "type": "single",
+    "w": 15
+  },
+  "heartbreak": {
+    "h": 16,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spells_vfx_and_ui/spr_heartbreak.png",
+    "type": "single",
+    "w": 20
+  },
+  "hometown_tree_pair": {
+    "h": 86,
+    "src": "extra/hometown/hometown_tree_pair.png",
+    "type": "single",
+    "w": 102
+  },
+  "hometown_tree_single": {
+    "h": 60,
+    "src": "extra/hometown/hometown_tree_single.png",
+    "type": "single",
+    "w": 55
+  },
+  "hospital_berdly": {
+    "h": 240,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/backgrounds_and_props/bg_hospital_room2_ch4_berdly_sideb.png",
+    "type": "single",
+    "w": 320
+  },
+  "icespell_flake": {
+    "h": 46,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spells_vfx_and_ui/spr_icespell_snowflake.png",
+    "type": "single",
+    "w": 46
+  },
+  "icespell_hex": {
+    "h": 22,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spells_vfx_and_ui/spr_icespell_hexagon.png",
+    "type": "single",
+    "w": 22
+  },
+  "icespell_mist": {
+    "h": 50,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spells_vfx_and_ui/spr_icespell_mist.png",
+    "type": "single",
+    "w": 50
+  },
+  "knight_hurt": {
+    "frames": [
+      "extra/chapter3/sprites/spr_roaringknight_hurt/spr_roaringknight_hurt_00.png",
+      "extra/chapter3/sprites/spr_roaringknight_hurt/spr_roaringknight_hurt_01.png",
+      "extra/chapter3/sprites/spr_roaringknight_hurt/spr_roaringknight_hurt_02.png"
+    ],
+    "h": 93,
+    "type": "anim",
+    "w": 100
+  },
+  "knight_pose": {
+    "frames": [
+      "extra/chapter3/sprites/spr_roaringknight_pose_ol/spr_roaringknight_pose_ol_00.png",
+      "extra/chapter3/sprites/spr_roaringknight_pose_ol/spr_roaringknight_pose_ol_01.png"
+    ],
+    "h": 85,
+    "type": "anim",
+    "w": 89
+  },
+  "knight_roar": {
+    "frames": [
+      "extra/chapter3/sprites/spr_roaringknight_front_roar/spr_roaringknight_front_roar_00.png",
+      "extra/chapter3/sprites/spr_roaringknight_front_roar/spr_roaringknight_front_roar_01.png"
+    ],
+    "h": 80,
+    "type": "anim",
+    "w": 70
+  },
+  "knight_slash": {
+    "frames": [
+      "extra/chapter3/sprites/spr_roaringknight_slash_red/spr_roaringknight_slash_red_00.png",
+      "extra/chapter3/sprites/spr_roaringknight_slash_red/spr_roaringknight_slash_red_01.png",
+      "extra/chapter3/sprites/spr_roaringknight_slash_red/spr_roaringknight_slash_red_02.png",
+      "extra/chapter3/sprites/spr_roaringknight_slash_red/spr_roaringknight_slash_red_03.png",
+      "extra/chapter3/sprites/spr_roaringknight_slash_red/spr_roaringknight_slash_red_04.png",
+      "extra/chapter3/sprites/spr_roaringknight_slash_red/spr_roaringknight_slash_red_05.png"
+    ],
+    "h": 120,
+    "type": "anim",
+    "w": 80
+  },
+  "kris_battle": {
+    "frames": [
+      "extra/chapter2/sprites/spr_krisb_idle/spr_krisb_idle_00.png",
+      "extra/chapter2/sprites/spr_krisb_idle/spr_krisb_idle_01.png",
+      "extra/chapter2/sprites/spr_krisb_idle/spr_krisb_idle_02.png",
+      "extra/chapter2/sprites/spr_krisb_idle/spr_krisb_idle_03.png",
+      "extra/chapter2/sprites/spr_krisb_idle/spr_krisb_idle_04.png",
+      "extra/chapter2/sprites/spr_krisb_idle/spr_krisb_idle_05.png"
+    ],
+    "h": 38,
+    "type": "anim",
+    "w": 36
+  },
+  "kris_dw_d": {
+    "frames": [
+      "extra/chapter2/sprites/spr_krisd_dark/spr_krisd_dark_00.png",
+      "extra/chapter2/sprites/spr_krisd_dark/spr_krisd_dark_01.png",
+      "extra/chapter2/sprites/spr_krisd_dark/spr_krisd_dark_02.png",
+      "extra/chapter2/sprites/spr_krisd_dark/spr_krisd_dark_03.png"
+    ],
+    "h": 38,
+    "type": "anim",
+    "w": 19
+  },
+  "kris_dw_l": {
+    "frames": [
+      "extra/chapter2/sprites/spr_krisl_dark/spr_krisl_dark_00.png",
+      "extra/chapter2/sprites/spr_krisl_dark/spr_krisl_dark_01.png",
+      "extra/chapter2/sprites/spr_krisl_dark/spr_krisl_dark_02.png",
+      "extra/chapter2/sprites/spr_krisl_dark/spr_krisl_dark_03.png"
+    ],
+    "h": 38,
+    "type": "anim",
+    "w": 19
+  },
+  "kris_dw_r": {
+    "frames": [
+      "extra/chapter2/sprites/spr_krisr_dark/spr_krisr_dark_00.png",
+      "extra/chapter2/sprites/spr_krisr_dark/spr_krisr_dark_01.png",
+      "extra/chapter2/sprites/spr_krisr_dark/spr_krisr_dark_02.png",
+      "extra/chapter2/sprites/spr_krisr_dark/spr_krisr_dark_03.png"
+    ],
+    "h": 38,
+    "type": "anim",
+    "w": 19
+  },
+  "kris_dw_u": {
+    "frames": [
+      "extra/chapter2/sprites/spr_krisu_dark/spr_krisu_dark_00.png",
+      "extra/chapter2/sprites/spr_krisu_dark/spr_krisu_dark_01.png",
+      "extra/chapter2/sprites/spr_krisu_dark/spr_krisu_dark_02.png",
+      "extra/chapter2/sprites/spr_krisu_dark/spr_krisu_dark_03.png"
+    ],
+    "h": 38,
+    "type": "anim",
+    "w": 19
+  },
+  "kris_fall_dw": {
+    "frames": [
+      "extra/chapter5_sky/kris_fall_dw/spr_kris_fall_d_dw_00.png",
+      "extra/chapter5_sky/kris_fall_dw/spr_kris_fall_d_dw_01.png",
+      "extra/chapter5_sky/kris_fall_dw/spr_kris_fall_d_dw_02.png"
+    ],
+    "type": "anim"
+  },
+  "kris_fall_lw": {
+    "frames": [
+      "extra/chapter5_sky/kris_fall_lw/spr_kris_fall_d_lw_00.png",
+      "extra/chapter5_sky/kris_fall_lw/spr_kris_fall_d_lw_01.png",
+      "extra/chapter5_sky/kris_fall_lw/spr_kris_fall_d_lw_02.png"
+    ],
+    "type": "anim"
+  },
+  "kris_fall_turn": {
+    "frames": [
+      "extra/chapter5_sky/kris_fall_turn/spr_kris_fall_turnaround_00.png",
+      "extra/chapter5_sky/kris_fall_turn/spr_kris_fall_turnaround_01.png",
+      "extra/chapter5_sky/kris_fall_turn/spr_kris_fall_turnaround_02.png",
+      "extra/chapter5_sky/kris_fall_turn/spr_kris_fall_turnaround_03.png",
+      "extra/chapter5_sky/kris_fall_turn/spr_kris_fall_turnaround_04.png"
+    ],
+    "type": "anim"
+  },
+  "kris_fall_white": {
+    "frames": [
+      "extra/chapter5_sky/kris_fall_white/spr_kris_fall_d_white_00.png",
+      "extra/chapter5_sky/kris_fall_white/spr_kris_fall_d_white_01.png",
+      "extra/chapter5_sky/kris_fall_white/spr_kris_fall_d_white_02.png"
+    ],
+    "type": "anim"
+  },
+  "kris_holdctrl": {
+    "h": 38,
+    "src": "extra/chapter3/sprites/spr_krisu_holdcontroller.png",
+    "type": "single",
+    "w": 19
+  },
+  "kris_holdctrl_hurt": {
+    "h": 38,
+    "src": "extra/chapter3/sprites/spr_krisu_holdcontroller_hurt.png",
+    "type": "single",
+    "w": 19
+  },
+  "kris_holdctrl_lookr": {
+    "h": 38,
+    "src": "extra/chapter3/sprites/spr_krisu_holdcontroller_lookright.png",
+    "type": "single",
+    "w": 19
+  },
+  "kris_house": {
+    "h": 190,
+    "src": "extra/chapter1/sprites/bg_building_krishouse.png",
+    "type": "single",
+    "w": 195
+  },
+  "kris_hug": {
+    "frames": [
+      "extra/chapter5_sky/kris_hug/spr_kris_hug_00.png",
+      "extra/chapter5_sky/kris_hug/spr_kris_hug_01.png",
+      "extra/chapter5_sky/kris_hug/spr_kris_hug_02.png",
+      "extra/chapter5_sky/kris_hug/spr_kris_hug_03.png"
+    ],
+    "type": "anim"
+  },
+  "kris_lw_d": {
+    "frames": [
+      "extra/chapter2/sprites/spr_krisd/spr_krisd_00.png",
+      "extra/chapter2/sprites/spr_krisd/spr_krisd_01.png",
+      "extra/chapter2/sprites/spr_krisd/spr_krisd_02.png",
+      "extra/chapter2/sprites/spr_krisd/spr_krisd_03.png"
+    ],
+    "h": 38,
+    "type": "anim",
+    "w": 19
+  },
+  "kris_lw_l": {
+    "frames": [
+      "extra/chapter2/sprites/spr_krisl/spr_krisl_00.png",
+      "extra/chapter2/sprites/spr_krisl/spr_krisl_01.png",
+      "extra/chapter2/sprites/spr_krisl/spr_krisl_02.png",
+      "extra/chapter2/sprites/spr_krisl/spr_krisl_03.png"
+    ],
+    "h": 38,
+    "type": "anim",
+    "w": 19
+  },
+  "kris_lw_r": {
+    "frames": [
+      "extra/chapter2/sprites/spr_krisr/spr_krisr_00.png",
+      "extra/chapter2/sprites/spr_krisr/spr_krisr_01.png",
+      "extra/chapter2/sprites/spr_krisr/spr_krisr_02.png",
+      "extra/chapter2/sprites/spr_krisr/spr_krisr_03.png"
+    ],
+    "h": 38,
+    "type": "anim",
+    "w": 19
+  },
+  "kris_lw_u": {
+    "frames": [
+      "extra/chapter2/sprites/spr_krisu/spr_krisu_00.png",
+      "extra/chapter2/sprites/spr_krisu/spr_krisu_01.png",
+      "extra/chapter2/sprites/spr_krisu/spr_krisu_02.png",
+      "extra/chapter2/sprites/spr_krisu/spr_krisu_03.png"
+    ],
+    "h": 38,
+    "type": "anim",
+    "w": 19
+  },
+  "kris_noelle_beach": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_kris_noelle_beach/spr_kris_noelle_beach_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_kris_noelle_beach/spr_kris_noelle_beach_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_kris_noelle_beach/spr_kris_noelle_beach_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_kris_noelle_beach/spr_kris_noelle_beach_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_kris_noelle_beach/spr_kris_noelle_beach_04.png"
+    ],
+    "h": 55,
+    "type": "anim",
+    "w": 42
+  },
+  "kris_remove_soul": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_04.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_05.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_06.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_07.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_08.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_09.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_10.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_11.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_12.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_13.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_14.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_15.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_16.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_17.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_18.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_19.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_20.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_21.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_22.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_23.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_24.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_25.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_26.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_27.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_28.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_29.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_30.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_31.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_32.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_33.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_34.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_35.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_36.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_37.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_38.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_39.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_40.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_41.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_42.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_43.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_31_kris_remove_soul/spr_cutscene_31_kris_remove_soul_44.png"
+    ],
+    "h": 37,
+    "type": "anim",
+    "w": 42
+  },
+  "kris_silo_r": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_kris_silo_walk_right/spr_kris_silo_walk_right_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_kris_silo_walk_right/spr_kris_silo_walk_right_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_kris_silo_walk_right/spr_kris_silo_walk_right_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_kris_silo_walk_right/spr_kris_silo_walk_right_03.png"
+    ],
+    "h": 38,
+    "type": "anim",
+    "w": 19
+  },
+  "lake_lines_1": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/backgrounds_and_props/spr_dw_lake_lines_1/spr_dw_lake_lines_1_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/backgrounds_and_props/spr_dw_lake_lines_1/spr_dw_lake_lines_1_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/backgrounds_and_props/spr_dw_lake_lines_1/spr_dw_lake_lines_1_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/backgrounds_and_props/spr_dw_lake_lines_1/spr_dw_lake_lines_1_03.png"
+    ],
+    "h": 20,
+    "type": "anim",
+    "w": 40
+  },
+  "mantle_fire": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/shadow_mantle/spr_shadow_mantle_onfire/spr_shadow_mantle_onfire_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/shadow_mantle/spr_shadow_mantle_onfire/spr_shadow_mantle_onfire_01.png"
+    ],
+    "h": 32,
+    "type": "anim",
+    "w": 32
+  },
+  "mantle_idle": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/shadow_mantle/spr_shadow_mantle_idle/spr_shadow_mantle_idle_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/shadow_mantle/spr_shadow_mantle_idle/spr_shadow_mantle_idle_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/shadow_mantle/spr_shadow_mantle_idle/spr_shadow_mantle_idle_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/shadow_mantle/spr_shadow_mantle_idle/spr_shadow_mantle_idle_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/shadow_mantle/spr_shadow_mantle_idle/spr_shadow_mantle_idle_04.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/shadow_mantle/spr_shadow_mantle_idle/spr_shadow_mantle_idle_05.png"
+    ],
+    "h": 32,
+    "type": "anim",
+    "w": 32
+  },
+  "mantle_item": {
+    "h": 32,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/shadow_mantle/spr_shadow_mantle.png",
+    "type": "single",
+    "w": 32
+  },
+  "mantle_laugh": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/shadow_mantle/spr_shadow_mantle_laugh/spr_shadow_mantle_laugh_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/shadow_mantle/spr_shadow_mantle_laugh/spr_shadow_mantle_laugh_01.png"
+    ],
+    "h": 32,
+    "type": "anim",
+    "w": 32
+  },
+  "noelle_23b_blush": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_cutscene_23b_noelle_blush/spr_cutscene_23b_noelle_blush_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_cutscene_23b_noelle_blush/spr_cutscene_23b_noelle_blush_01.png"
+    ],
+    "h": 48,
+    "type": "anim",
+    "w": 23
+  },
+  "noelle_face_ch2": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_04.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_05.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_06.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_07.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_08.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_09.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_10.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_11.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_12.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_13.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_14.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_15.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_16.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_17.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_18.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_19.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_20.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_21.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_22.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_23.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_24.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_25.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_26.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_27.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_28.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_29.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_30.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_31.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_32.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_33.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_34.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_35.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_36.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_37.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_38.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_39.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_40.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_face_n_matome/spr_face_n_matome_41.png"
+    ],
+    "h": 62,
+    "type": "anim",
+    "w": 54
+  },
+  "noelle_float_sb": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_float_sideb/spr_noelleb_float_sideb_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_float_sideb/spr_noelleb_float_sideb_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_float_sideb/spr_noelleb_float_sideb_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_float_sideb/spr_noelleb_float_sideb_03.png"
+    ],
+    "h": 53,
+    "type": "anim",
+    "w": 35
+  },
+  "noelle_house_clean": {
+    "h": 235,
+    "src": "extra/hometown/bg_noellehouse_exterior.png",
+    "type": "single",
+    "w": 564
+  },
+  "noelle_house_ext": {
+    "h": 560,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/backgrounds_and_props/bg_noellehouse_exterior_full.png",
+    "type": "single",
+    "w": 564
+  },
+  "noelle_idle_sb": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_idle_sideb/spr_noelleb_idle_sideb_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_idle_sideb/spr_noelleb_idle_sideb_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_idle_sideb/spr_noelleb_idle_sideb_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_idle_sideb/spr_noelleb_idle_sideb_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_idle_sideb/spr_noelleb_idle_sideb_04.png"
+    ],
+    "h": 46,
+    "type": "anim",
+    "w": 26
+  },
+  "noelle_kris_hang_laugh": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_hang_down_laugh/spr_noelle_kris_hang_down_laugh_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_hang_down_laugh/spr_noelle_kris_hang_down_laugh_01.png"
+    ],
+    "h": 46,
+    "type": "anim",
+    "w": 38
+  },
+  "noelle_kris_pull_01": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_pull_walk_water_01/spr_noelle_kris_pull_walk_water_01_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_pull_walk_water_01/spr_noelle_kris_pull_walk_water_01_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_pull_walk_water_01/spr_noelle_kris_pull_walk_water_01_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_pull_walk_water_01/spr_noelle_kris_pull_walk_water_01_03.png"
+    ],
+    "h": 47,
+    "type": "anim",
+    "w": 38
+  },
+  "noelle_kris_pull_03": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_pull_walk_water_03/spr_noelle_kris_pull_walk_water_03_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_pull_walk_water_03/spr_noelle_kris_pull_walk_water_03_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_pull_walk_water_03/spr_noelle_kris_pull_walk_water_03_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_pull_walk_water_03/spr_noelle_kris_pull_walk_water_03_03.png"
+    ],
+    "h": 47,
+    "type": "anim",
+    "w": 38
+  },
+  "noelle_kris_pull_05": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_pull_walk_water_05/spr_noelle_kris_pull_walk_water_05_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_pull_walk_water_05/spr_noelle_kris_pull_walk_water_05_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_pull_walk_water_05/spr_noelle_kris_pull_walk_water_05_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_pull_walk_water_05/spr_noelle_kris_pull_walk_water_05_03.png"
+    ],
+    "h": 47,
+    "type": "anim",
+    "w": 38
+  },
+  "noelle_kris_pull_06": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_pull_walk_water_06/spr_noelle_kris_pull_walk_water_06_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_pull_walk_water_06/spr_noelle_kris_pull_walk_water_06_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_pull_walk_water_06/spr_noelle_kris_pull_walk_water_06_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_pull_walk_water_06/spr_noelle_kris_pull_walk_water_06_03.png"
+    ],
+    "h": 47,
+    "type": "anim",
+    "w": 38
+  },
+  "noelle_kris_pull_start": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_pull_walk_water_start/spr_noelle_kris_pull_walk_water_start_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_pull_walk_water_start/spr_noelle_kris_pull_walk_water_start_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_pull_walk_water_start/spr_noelle_kris_pull_walk_water_start_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_pull_walk_water_start/spr_noelle_kris_pull_walk_water_start_03.png"
+    ],
+    "h": 47,
+    "type": "anim",
+    "w": 38
+  },
+  "noelle_kris_take_hands": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_take_hands/spr_noelle_kris_take_hands_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_take_hands/spr_noelle_kris_take_hands_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_take_hands/spr_noelle_kris_take_hands_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_take_hands/spr_noelle_kris_take_hands_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_take_hands/spr_noelle_kris_take_hands_04.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_take_hands/spr_noelle_kris_take_hands_05.png"
+    ],
+    "h": 46,
+    "type": "anim",
+    "w": 38
+  },
+  "noelle_kris_take_silo": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_take_hands_silo/spr_noelle_kris_take_hands_silo_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_take_hands_silo/spr_noelle_kris_take_hands_silo_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_take_hands_silo/spr_noelle_kris_take_hands_silo_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_take_hands_silo/spr_noelle_kris_take_hands_silo_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_take_hands_silo/spr_noelle_kris_take_hands_silo_04.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_kris_take_hands_silo/spr_noelle_kris_take_hands_silo_05.png"
+    ],
+    "h": 46,
+    "type": "anim",
+    "w": 38
+  },
+  "noelle_pray": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_pray/spr_noelleb_pray_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_pray/spr_noelleb_pray_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_pray/spr_noelleb_pray_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_pray/spr_noelleb_pray_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_pray/spr_noelleb_pray_04.png"
+    ],
+    "h": 46,
+    "type": "anim",
+    "w": 26
+  },
+  "noelle_room": {
+    "h": 240,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/backgrounds_and_props/bg_noellehouse_noelle.png",
+    "type": "single",
+    "w": 320
+  },
+  "noelle_shocked_dw": {
+    "h": 46,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_shocked_dw.png",
+    "type": "single",
+    "w": 23
+  },
+  "noelle_shocked_lw": {
+    "h": 46,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_shocked_lw.png",
+    "type": "single",
+    "w": 23
+  },
+  "noelle_silo_chest": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_silo_hands_to_chest/spr_noelle_silo_hands_to_chest_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_silo_hands_to_chest/spr_noelle_silo_hands_to_chest_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_silo_hands_to_chest/spr_noelle_silo_hands_to_chest_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_silo_hands_to_chest/spr_noelle_silo_hands_to_chest_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_silo_hands_to_chest/spr_noelle_silo_hands_to_chest_04.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_silo_hands_to_chest/spr_noelle_silo_hands_to_chest_05.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_silo_hands_to_chest/spr_noelle_silo_hands_to_chest_06.png"
+    ],
+    "h": 46,
+    "type": "anim",
+    "w": 19
+  },
+  "noelle_silo_lookback": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_silo_look_back/spr_noelle_silo_look_back_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_silo_look_back/spr_noelle_silo_look_back_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_silo_look_back/spr_noelle_silo_look_back_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_silo_look_back/spr_noelle_silo_look_back_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_silo_look_back/spr_noelle_silo_look_back_04.png"
+    ],
+    "h": 49,
+    "type": "anim",
+    "w": 33
+  },
+  "noelle_silo_right": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_silo_right/spr_noelle_silo_right_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_silo_right/spr_noelle_silo_right_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_silo_right/spr_noelle_silo_right_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_silo_right/spr_noelle_silo_right_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_silo_right/spr_noelle_silo_right_04.png"
+    ],
+    "h": 49,
+    "type": "anim",
+    "w": 33
+  },
+  "noelle_silo_wind": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_silo_wind_kneel/spr_noelle_silo_wind_kneel_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_silo_wind_kneel/spr_noelle_silo_wind_kneel_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_silo_wind_kneel/spr_noelle_silo_wind_kneel_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_silo_wind_kneel/spr_noelle_silo_wind_kneel_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/noelle_kris_silo_and_beach/spr_noelle_silo_wind_kneel/spr_noelle_silo_wind_kneel_04.png"
+    ],
+    "h": 49,
+    "type": "anim",
+    "w": 33
+  },
+  "noelle_snowflakes": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/backgrounds_and_props/spr_noellehouse_noelle_snowflakes/spr_noellehouse_noelle_snowflakes_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/backgrounds_and_props/spr_noellehouse_noelle_snowflakes/spr_noellehouse_noelle_snowflakes_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/backgrounds_and_props/spr_noellehouse_noelle_snowflakes/spr_noellehouse_noelle_snowflakes_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/03_Chapter4_HolidayHouse_SideB/sprites/backgrounds_and_props/spr_noellehouse_noelle_snowflakes/spr_noellehouse_noelle_snowflakes_03.png"
+    ],
+    "h": 30,
+    "type": "anim",
+    "w": 169
+  },
+  "noelle_spell": {
+    "frames": [
+      "extra/chapter5_sky/noelle_spell/spr_noelleb_spell_00.png",
+      "extra/chapter5_sky/noelle_spell/spr_noelleb_spell_01.png",
+      "extra/chapter5_sky/noelle_spell/spr_noelleb_spell_02.png",
+      "extra/chapter5_sky/noelle_spell/spr_noelleb_spell_03.png",
+      "extra/chapter5_sky/noelle_spell/spr_noelleb_spell_04.png",
+      "extra/chapter5_sky/noelle_spell/spr_noelleb_spell_05.png",
+      "extra/chapter5_sky/noelle_spell/spr_noelleb_spell_06.png",
+      "extra/chapter5_sky/noelle_spell/spr_noelleb_spell_07.png",
+      "extra/chapter5_sky/noelle_spell/spr_noelleb_spell_08.png"
+    ],
+    "type": "anim"
+  },
+  "noelle_spell_sp": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_spell_special/spr_noelleb_spell_special_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_spell_special/spr_noelleb_spell_special_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_spell_special/spr_noelleb_spell_special_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_spell_special/spr_noelleb_spell_special_03.png"
+    ],
+    "h": 50,
+    "type": "anim",
+    "w": 35
+  },
+  "noelle_victory": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_victory/spr_noelleb_victory_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_victory/spr_noelleb_victory_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_victory/spr_noelleb_victory_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_victory/spr_noelleb_victory_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelleb_victory/spr_noelleb_victory_04.png"
+    ],
+    "h": 46,
+    "type": "anim",
+    "w": 23
+  },
+  "noelle_walk_d_dw": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_down_dw/spr_noelle_walk_down_dw_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_down_dw/spr_noelle_walk_down_dw_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_down_dw/spr_noelle_walk_down_dw_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_down_dw/spr_noelle_walk_down_dw_03.png"
+    ],
+    "h": 48,
+    "type": "anim",
+    "w": 23
+  },
+  "noelle_walk_d_lw": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_down_lw/spr_noelle_walk_down_lw_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_down_lw/spr_noelle_walk_down_lw_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_down_lw/spr_noelle_walk_down_lw_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_down_lw/spr_noelle_walk_down_lw_03.png"
+    ],
+    "h": 47,
+    "type": "anim",
+    "w": 23
+  },
+  "noelle_walk_l_dw": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_left_dw/spr_noelle_walk_left_dw_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_left_dw/spr_noelle_walk_left_dw_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_left_dw/spr_noelle_walk_left_dw_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_left_dw/spr_noelle_walk_left_dw_03.png"
+    ],
+    "h": 46,
+    "type": "anim",
+    "w": 23
+  },
+  "noelle_walk_l_lw": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_left_lw/spr_noelle_walk_left_lw_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_left_lw/spr_noelle_walk_left_lw_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_left_lw/spr_noelle_walk_left_lw_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_left_lw/spr_noelle_walk_left_lw_03.png"
+    ],
+    "h": 46,
+    "type": "anim",
+    "w": 23
+  },
+  "noelle_walk_l_sad_dw": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_left_sad_dw/spr_noelle_walk_left_sad_dw_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_left_sad_dw/spr_noelle_walk_left_sad_dw_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_left_sad_dw/spr_noelle_walk_left_sad_dw_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_left_sad_dw/spr_noelle_walk_left_sad_dw_03.png"
+    ],
+    "h": 46,
+    "type": "anim",
+    "w": 23
+  },
+  "noelle_walk_r_blush_dw": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_right_blush_dw/spr_noelle_walk_right_blush_dw_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_right_blush_dw/spr_noelle_walk_right_blush_dw_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_right_blush_dw/spr_noelle_walk_right_blush_dw_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_right_blush_dw/spr_noelle_walk_right_blush_dw_03.png"
+    ],
+    "h": 46,
+    "type": "anim",
+    "w": 23
+  },
+  "noelle_walk_r_dw": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_right_dw/spr_noelle_walk_right_dw_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_right_dw/spr_noelle_walk_right_dw_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_right_dw/spr_noelle_walk_right_dw_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_right_dw/spr_noelle_walk_right_dw_03.png"
+    ],
+    "h": 46,
+    "type": "anim",
+    "w": 23
+  },
+  "noelle_walk_r_lw": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_right_lw/spr_noelle_walk_right_lw_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_right_lw/spr_noelle_walk_right_lw_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_right_lw/spr_noelle_walk_right_lw_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_right_lw/spr_noelle_walk_right_lw_03.png"
+    ],
+    "h": 46,
+    "type": "anim",
+    "w": 23
+  },
+  "noelle_walk_r_sad_dw": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_right_sad_dw/spr_noelle_walk_right_sad_dw_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_right_sad_dw/spr_noelle_walk_right_sad_dw_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_right_sad_dw/spr_noelle_walk_right_sad_dw_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_right_sad_dw/spr_noelle_walk_right_sad_dw_03.png"
+    ],
+    "h": 46,
+    "type": "anim",
+    "w": 23
+  },
+  "noelle_walk_r_smile_dw": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_right_smile_dw/spr_noelle_walk_right_smile_dw_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_right_smile_dw/spr_noelle_walk_right_smile_dw_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_right_smile_dw/spr_noelle_walk_right_smile_dw_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_right_smile_dw/spr_noelle_walk_right_smile_dw_03.png"
+    ],
+    "h": 46,
+    "type": "anim",
+    "w": 23
+  },
+  "noelle_walk_u_lw": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_up_lw/spr_noelle_walk_up_lw_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_up_lw/spr_noelle_walk_up_lw_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_up_lw/spr_noelle_walk_up_lw_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/noelle_sideb_and_battle/spr_noelle_walk_up_lw/spr_noelle_walk_up_lw_03.png"
+    ],
+    "h": 47,
+    "type": "anim",
+    "w": 23
+  },
+  "prophecy_end": {
+    "h": 124,
+    "src": "extra/chapter4/sprites/spr_dw_church_prophecy_end1.png",
+    "type": "single",
+    "w": 199
+  },
+  "prophecy_h1": {
+    "h": 124,
+    "src": "extra/chapter4/sprites/spr_dw_church_prophecy_heroes1.png",
+    "type": "single",
+    "w": 199
+  },
+  "prophecy_h2": {
+    "h": 124,
+    "src": "extra/chapter4/sprites/spr_dw_church_prophecy_heroes2.png",
+    "type": "single",
+    "w": 199
+  },
+  "ramb_half_stone": {
+    "h": 32,
+    "src": "extra/chapter3/sprites/spr_npc_ramb_half_stone.png",
+    "type": "single",
+    "w": 48
+  },
+  "ring_p2": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spells_vfx_and_ui/spr_ring_particle2/spr_ring_particle2_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spells_vfx_and_ui/spr_ring_particle2/spr_ring_particle2_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spells_vfx_and_ui/spr_ring_particle2/spr_ring_particle2_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spells_vfx_and_ui/spr_ring_particle2/spr_ring_particle2_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spells_vfx_and_ui/spr_ring_particle2/spr_ring_particle2_04.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spells_vfx_and_ui/spr_ring_particle2/spr_ring_particle2_05.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spells_vfx_and_ui/spr_ring_particle2/spr_ring_particle2_06.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spells_vfx_and_ui/spr_ring_particle2/spr_ring_particle2_07.png"
+    ],
+    "h": 30,
+    "type": "anim",
+    "w": 30
+  },
+  "rosering": {
+    "h": 170,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_dw_rosering.png",
+    "type": "single",
+    "w": 170
+  },
+  "savepoint": {
+    "frames": [
+      "extra/chapter2/sprites/spr_savepoint/spr_savepoint_00.png",
+      "extra/chapter2/sprites/spr_savepoint/spr_savepoint_01.png",
+      "extra/chapter2/sprites/spr_savepoint/spr_savepoint_02.png",
+      "extra/chapter2/sprites/spr_savepoint/spr_savepoint_03.png",
+      "extra/chapter2/sprites/spr_savepoint/spr_savepoint_04.png",
+      "extra/chapter2/sprites/spr_savepoint/spr_savepoint_05.png"
+    ],
+    "h": 19,
+    "type": "anim",
+    "w": 20
+  },
+  "shelter": {
+    "h": 120,
+    "src": "extra/chapter3/sprites/spr_shelter.png",
+    "type": "single",
+    "w": 209
+  },
+  "shelter_open": {
+    "h": 120,
+    "src": "extra/chapter3/sprites/spr_shelter_open.png",
+    "type": "single",
+    "w": 209
+  },
+  "sneo_body": {
+    "h": 89,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spamton_neo_and_pipis/spr_sneo_body.png",
+    "type": "single",
+    "w": 82
+  },
+  "sneo_head": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spamton_neo_and_pipis/spr_sneo_head/spr_sneo_head_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spamton_neo_and_pipis/spr_sneo_head/spr_sneo_head_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spamton_neo_and_pipis/spr_sneo_head/spr_sneo_head_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spamton_neo_and_pipis/spr_sneo_head/spr_sneo_head_03.png"
+    ],
+    "h": 89,
+    "type": "anim",
+    "w": 82
+  },
+  "sneo_wingl": {
+    "h": 89,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spamton_neo_and_pipis/spr_sneo_wingl.png",
+    "type": "single",
+    "w": 82
+  },
+  "sneo_wingr": {
+    "h": 89,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spamton_neo_and_pipis/spr_sneo_wingr.png",
+    "type": "single",
+    "w": 82
+  },
+  "snowfall": {
+    "h": 64,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spells_vfx_and_ui/bg_snowfall.png",
+    "type": "single",
+    "w": 64
+  },
+  "swordroute_bg": {
+    "h": 250,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_gameshow_swordroutebg.png",
+    "type": "single",
+    "w": 330
+  },
+  "swordroute_tvglow": {
+    "h": 80,
+    "src": "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_gameshow_swordroute_tvglow.png",
+    "type": "single",
+    "w": 320
+  },
+  "thorns_a": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_rising_thorns_a/spr_rising_thorns_a_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_rising_thorns_a/spr_rising_thorns_a_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_rising_thorns_a/spr_rising_thorns_a_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/04_Chapter5_WeirdRoute/sprites/faces_thorns_and_symbols/spr_rising_thorns_a/spr_rising_thorns_a_03.png"
+    ],
+    "h": 60,
+    "type": "anim",
+    "w": 90
+  },
+  "titan_crack": {
+    "frames": [
+      "extra/chapter4/sprites/spr_titan_crack/spr_titan_crack_00.png",
+      "extra/chapter4/sprites/spr_titan_crack/spr_titan_crack_01.png",
+      "extra/chapter4/sprites/spr_titan_crack/spr_titan_crack_02.png",
+      "extra/chapter4/sprites/spr_titan_crack/spr_titan_crack_03.png",
+      "extra/chapter4/sprites/spr_titan_crack/spr_titan_crack_04.png",
+      "extra/chapter4/sprites/spr_titan_crack/spr_titan_crack_05.png",
+      "extra/chapter4/sprites/spr_titan_crack/spr_titan_crack_06.png"
+    ],
+    "h": 210,
+    "type": "anim",
+    "w": 346
+  },
+  "tv_frozen": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_dw_teevie_tv_shows_frozen/spr_dw_teevie_tv_shows_frozen_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/02_Chapter3_SwordRoute_Echo/sprites/swordroute_ice_and_deer/spr_dw_teevie_tv_shows_frozen/spr_dw_teevie_tv_shows_frozen_01.png"
+    ],
+    "h": 40,
+    "type": "anim",
+    "w": 40
+  },
+  "tv_static_smile": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_32_tv_static_smile/spr_cutscene_32_tv_static_smile_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_32_tv_static_smile/spr_cutscene_32_tv_static_smile_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_32_tv_static_smile/spr_cutscene_32_tv_static_smile_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/scenes_and_backgrounds/spr_cutscene_32_tv_static_smile/spr_cutscene_32_tv_static_smile_03.png"
+    ],
+    "h": 66,
+    "type": "anim",
+    "w": 47
+  },
+  "weirdlight": {
+    "frames": [
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spells_vfx_and_ui/spr_weirdlight/spr_weirdlight_00.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spells_vfx_and_ui/spr_weirdlight/spr_weirdlight_01.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spells_vfx_and_ui/spr_weirdlight/spr_weirdlight_02.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spells_vfx_and_ui/spr_weirdlight/spr_weirdlight_03.png",
+      "snowgrave/DELTARUNE_Snowgrave_WeirdRoute_Assets/01_Chapter2_Snowgrave/sprites/spells_vfx_and_ui/spr_weirdlight/spr_weirdlight_04.png"
+    ],
+    "h": 11,
+    "type": "anim",
+    "w": 31
+  }
+}

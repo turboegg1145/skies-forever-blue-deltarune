@@ -1,0 +1,21 @@
+# Dependencies
+app/node_modules/
+
+# Copyrighted game textures, original MV & extracted audio
+raw/
+assets/
+analysis/sfb_audio.m4a
+analysis/sfb_audio.wav
+analysis/ref_frames/
+analysis/*.png
+analysis/snowgrave_catalog.txt
+
+# Rendered videos, intermediate splice chunks & proof sheets
+*.mp4
+*.m4a
+*.wav
+*.tar.gz
+proof/
+proof_sheet_*.png
+tmp_*/
+.DS_Store
