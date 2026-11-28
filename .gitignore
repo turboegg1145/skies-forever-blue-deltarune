@@ -17,5 +17,6 @@ analysis/snowgrave_catalog.txt
 *.tar.gz
 proof/
 proof_sheet_*.png
+Skies_Forever_Blue_DELTARUNE_Cover_*.png
 tmp_*/
 .DS_Store

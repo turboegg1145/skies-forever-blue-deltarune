@@ -1039,15 +1039,60 @@ export function renderLakeAndHall(ctx, octx, W, H, t, sprites, audio) {
     drawSpr(ctx, sprites.get('board_kris_r', Math.floor(t * 2)), raftX + 5, raftY - 9, 1.15, { alpha: 0.78 });
     drawSpr(ctx, sprites.get('board_deer_r', Math.floor(t * 2)), raftX - 9, raftY - 9, 1.15, { alpha: 0.78 });
 
-    // Mirrored Reflections of Noelle & Kris in the lake water!
+    // Truly inverted, indigo-tinted, horizontally wave-rippled water reflections of Noelle & Kris!
     const noelleU = sprites.get('noelle_walk_u_lw', 0);
     const krisU = sprites.get('kris_lw_u', 0);
-    ctx.save();
-    ctx.globalAlpha = 0.48;
-    const refWave = Math.round(Math.sin(t * 5) * 2);
-    drawSpr(ctx, noelleU, mx - 30 + refWave, 226, 1.5, { scaleX: 1.5, scaleY: -1.35 });
-    drawSpr(ctx, krisU, mx + 30 - refWave, 226, 1.5, { scaleX: 1.5, scaleY: -1.35 });
-    ctx.restore();
+    const drawMoonReflection = (spr, rx, topY, scX, scY, phase) => {
+      if (!spr) return;
+      if (!renderLakeAndHall._refBuf) {
+        const b = document.createElement('canvas');
+        b.width = 140;
+        b.height = 140;
+        renderLakeAndHall._refBuf = b;
+        renderLakeAndHall._refCtx = b.getContext('2d');
+      }
+      const buf = renderLakeAndHall._refBuf;
+      const bctx = renderLakeAndHall._refCtx;
+      const mid = 70;
+      const dw = Math.round(spr.width * scX);
+      const dh = Math.round(spr.height * scY);
+
+      bctx.setTransform(1, 0, 0, 1, 0, 0);
+      bctx.clearRect(0, 0, 140, 140);
+      bctx.imageSmoothingEnabled = false;
+      // Draw sprite truly UPSIDE-DOWN (feet at top, head downward into the lake!)
+      bctx.save();
+      bctx.translate(mid, 0);
+      bctx.scale(1, -1);
+      bctx.drawImage(spr, Math.round(-dw / 2), -dh, dw, dh);
+      bctx.restore();
+
+      // Apply moonlit indigo water absorption gradient strictly over reflected sprite pixels
+      bctx.save();
+      bctx.globalCompositeOperation = 'source-atop';
+      const wgRef = bctx.createLinearGradient(0, 0, 0, dh);
+      wgRef.addColorStop(0.0, 'rgba(72, 118, 255, 0.34)');
+      wgRef.addColorStop(0.5, 'rgba(34, 52, 206, 0.56)');
+      wgRef.addColorStop(1.0, 'rgba(18, 20, 128, 0.84)');
+      bctx.fillStyle = wgRef;
+      bctx.fillRect(0, 0, 140, dh);
+      bctx.restore();
+
+      // Composite in 2px horizontal animated wave-rippled slices with natural depth fade!
+      ctx.save();
+      const sliceH = 2;
+      for (let ly = 0; ly < dh; ly += sliceH) {
+        const frac = ly / Math.max(1, dh);
+        const destY = Math.round(topY + ly);
+        if (destY < waterY + 26 || destY >= PH) continue;
+        const wave = Math.round(Math.sin(t * 4.4 + ly * 0.26 + phase) * (1.2 + frac * 3.4));
+        ctx.globalAlpha = 0.44 * (1 - frac * 0.62);
+        ctx.drawImage(buf, 0, ly, 140, sliceH, Math.round(rx - mid + wave), destY, 140, sliceH);
+      }
+      ctx.restore();
+    };
+    drawMoonReflection(noelleU, mx - 30, 198, 1.55, 1.32, 0.0);
+    drawMoonReflection(krisU, mx + 30, 198, 1.55, 1.32, 1.4);
 
     // Wooden Pier stretching horizontally across water
     const pierY = 164;

@@ -51,27 +51,110 @@ function hasNvenc() {
   }
 }
 
+function findFirstExisting(paths) {
+  for (const p of paths) {
+    if (p && fs.existsSync(p)) return p;
+  }
+  return null;
+}
+
+function buildNvidiaGpuEnv() {
+  const env = { ...process.env };
+  const eglJson = findFirstExisting([
+    '/usr/share/glvnd/egl_vendor.d/10_nvidia.json',
+    '/etc/glvnd/egl_vendor.d/10_nvidia.json',
+    '/usr/local/share/glvnd/egl_vendor.d/10_nvidia.json',
+  ]);
+  const vkJson = findFirstExisting([
+    '/usr/share/vulkan/icd.d/nvidia_icd.json',
+    '/etc/vulkan/icd.d/nvidia_icd.json',
+    '/usr/local/share/vulkan/icd.d/nvidia_icd.json',
+  ]);
+  if (eglJson) env.__EGL_VENDOR_LIBRARY_FILENAMES = eglJson;
+  if (vkJson) {
+    env.VK_ICD_FILENAMES = vkJson;
+    env.VK_DRIVER_FILES = vkJson;
+  }
+  env.__GLX_VENDOR_LIBRARY_NAME = 'nvidia';
+  env.LIBGL_ALWAYS_SOFTWARE = '0';
+  return { env, eglJson, vkJson };
+}
+
 async function detectBestBrowserArgs() {
   const execPath = findChrome();
+  const { env: gpuEnv, eglJson, vkJson } = buildNvidiaGpuEnv();
+  console.log(`[GPU ENV] eglJson=${eglJson || 'none'} | vkJson=${vkJson || 'none'} | DISPLAY=${process.env.DISPLAY || 'none'} | execPath=${execPath || 'playwright-chromium'}`);
+
   const baseArgs = [
     '--no-sandbox',
     '--disable-setuid-sandbox',
     '--disable-dev-shm-usage',
     '--ignore-gpu-blocklist',
     '--disable-gpu-sandbox',
+    '--enable-gpu-rasterization',
+    '--enable-webgl',
   ];
 
+  // Try full Chromium (--headless=new via channel: 'chromium' when using Playwright's browser)
+  // AND NVIDIA Vulkan/EGL backends before falling back to SwiftShader CPU!
   const profiles = [
-    { name: 'ANGLE-EGL-GPU', args: [...baseArgs, '--use-gl=angle', '--use-angle=gl-egl', '--enable-webgl'] },
-    { name: 'ANGLE-Vulkan-GPU', args: [...baseArgs, '--use-gl=angle', '--use-angle=vulkan', '--enable-features=Vulkan'] },
-    { name: 'EGL-GPU', args: [...baseArgs, '--use-gl=egl'] },
-    { name: 'SwiftShader-CPU', args: [...baseArgs, '--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] },
+    {
+      name: 'NVIDIA-Vulkan-HeadlessNew',
+      useChannelChromium: !execPath,
+      env: gpuEnv,
+      args: [...baseArgs, '--headless=new', '--use-gl=angle', '--use-angle=vulkan', '--enable-features=Vulkan', '--disable-vulkan-surface', '--use-cmd-decoder=passthrough'],
+    },
+    {
+      name: 'NVIDIA-EGL-HeadlessNew',
+      useChannelChromium: !execPath,
+      env: gpuEnv,
+      args: [...baseArgs, '--headless=new', '--use-gl=angle', '--use-angle=gl-egl', '--use-cmd-decoder=passthrough', '--ozone-platform=headless'],
+    },
+    {
+      name: 'NVIDIA-EGL-Xvfb',
+      useChannelChromium: !execPath,
+      env: gpuEnv,
+      headless: false,
+      requiresDisplay: true,
+      args: [...baseArgs, '--use-gl=angle', '--use-angle=gl-egl', '--use-cmd-decoder=passthrough'],
+    },
+    {
+      name: 'NVIDIA-Vulkan-Xvfb',
+      useChannelChromium: !execPath,
+      env: gpuEnv,
+      headless: false,
+      requiresDisplay: true,
+      args: [...baseArgs, '--use-gl=angle', '--use-angle=vulkan', '--enable-features=Vulkan', '--disable-vulkan-surface'],
+    },
+    {
+      name: 'ANGLE-EGL-GPU',
+      useChannelChromium: false,
+      env: gpuEnv,
+      args: [...baseArgs, '--use-gl=angle', '--use-angle=gl-egl'],
+    },
+    {
+      name: 'SwiftShader-CPU',
+      useChannelChromium: false,
+      env: process.env,
+      args: [...baseArgs, '--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'],
+    },
   ];
 
   for (const prof of profiles) {
+    if (prof.requiresDisplay && !process.env.DISPLAY) continue;
     let browser;
     try {
-      browser = await chromium.launch({ executablePath: execPath, headless: true, args: prof.args });
+      const launchOpts = {
+        headless: prof.headless !== undefined ? prof.headless : true,
+        args: prof.args,
+        env: prof.env,
+      };
+      if (execPath) {
+        launchOpts.executablePath = execPath;
+      } else if (prof.useChannelChromium) {
+        launchOpts.channel = 'chromium';
+      }
+      browser = await chromium.launch(launchOpts);
       const page = await browser.newPage({ viewport: { width: 320, height: 180 } });
       const info = await page.evaluate(() => {
         const cv = document.createElement('canvas');
@@ -86,7 +169,12 @@ async function detectBestBrowserArgs() {
         const isHw = !/swiftshader|llvmpipe|software/i.test(info);
         console.log(`[GL PROBE] ${prof.name} -> ${info} (hw=${isHw})`);
         if (isHw || prof.name === 'SwiftShader-CPU') {
-          return { name: prof.name, renderer: info, isHw, execPath, args: prof.args };
+          return {
+            name: prof.name,
+            renderer: info,
+            isHw,
+            launchOpts,
+          };
         }
       }
     } catch (e) {
@@ -94,12 +182,16 @@ async function detectBestBrowserArgs() {
       console.log(`[GL PROBE] ${prof.name} failed: ${e.message.split('\n')[0]}`);
     }
   }
+  const fallbackOpts = {
+    headless: true,
+    args: [...baseArgs, '--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'],
+  };
+  if (execPath) fallbackOpts.executablePath = execPath;
   return {
     name: 'SwiftShader-CPU',
     renderer: 'SwiftShader',
     isHw: false,
-    execPath,
-    args: [...baseArgs, '--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'],
+    launchOpts: fallbackOpts,
   };
 }
 
@@ -165,11 +257,7 @@ function startServer(workerSinks) {
 }
 
 async function renderRangeWorker(port, workerSinks, browserCfg, useNvenc, useRawPipe, startFrame, endFrame, width, height, outPath, workerId) {
-  const browser = await chromium.launch({
-    executablePath: browserCfg.execPath,
-    headless: true,
-    args: browserCfg.args,
-  });
+  const browser = await chromium.launch(browserCfg.launchOpts);
 
   const ffArgs = ['-y', '-v', 'error'];
   if (useRawPipe) {
@@ -178,9 +266,9 @@ async function renderRangeWorker(port, workerSinks, browserCfg, useNvenc, useRaw
     ffArgs.push('-f', 'image2pipe', '-vcodec', 'png', '-r', String(FPS), '-i', '-');
   }
   if (useNvenc) {
-    ffArgs.push('-c:v', 'h264_nvenc', '-preset', 'p4', '-rc', 'vbr', '-cq', '16', '-b:v', '0', '-pix_fmt', 'yuv420p', outPath);
+    ffArgs.push('-c:v', 'h264_nvenc', '-preset', 'p4', '-rc', 'vbr', '-cq', '16', '-b:v', '0', '-profile:v', 'main', '-level:v', '4.0', '-pix_fmt', 'yuv420p', '-video_track_timescale', '15360', outPath);
   } else {
-    ffArgs.push('-c:v', 'libx264', '-preset', 'fast', '-crf', '16', '-pix_fmt', 'yuv420p', outPath);
+    ffArgs.push('-c:v', 'libx264', '-preset', 'fast', '-crf', '16', '-profile:v', 'main', '-level:v', '4.0', '-pix_fmt', 'yuv420p', '-video_track_timescale', '15360', outPath);
   }
 
   const ff = spawn('ffmpeg', ffArgs, { stdio: ['pipe', 'inherit', 'inherit'] });

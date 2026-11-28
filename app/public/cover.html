@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" href="data:," />
+  <title>Skies Forever Blue — DELTARUNE 4:3 Cover Renderer</title>
+  <style>
+    @font-face {
+      font-family: 'PressStart2P';
+      src: url('/public/fonts/PressStart2P.woff2') format('woff2');
+      font-weight: 400;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'PixelifySans';
+      src: url('/public/fonts/PixelifySans.woff2') format('woff2');
+      font-weight: 400 700;
+      font-style: normal;
+    }
+    @font-face {
+      font-family: 'CormorantGaramond';
+      src: url('/public/fonts/CormorantGaramond.woff2') format('woff2');
+      font-weight: 400 700;
+      font-style: normal italic;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1920px;
+      height: 1440px;
+      background: #061848;
+      overflow: hidden;
+    }
+    canvas#cover {
+      display: block;
+      width: 1920px;
+      height: 1440px;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="cover" width="1920" height="1440"></canvas>
+  <script type="module" src="/src/cover.js"></script>
+</body>
+</html>

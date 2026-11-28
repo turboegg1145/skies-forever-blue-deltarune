@@ -157,20 +157,23 @@ export function drawSpr(ctx, img, x, y, scale = 1, opts = {}) {
     anchorX = 0.5,
     anchorY = 0.5,
     flipX = false,
+    flipY = false,
     alpha = 1,
     tint = null,
     rot = 0,
     scaleX = scale,
     scaleY = scale,
   } = opts;
-  const w = Math.round(img.width * scaleX);
-  const h = Math.round(img.height * scaleY);
+  const doFlipX = Boolean(flipX) !== (scaleX < 0);
+  const doFlipY = Boolean(flipY) !== (scaleY < 0);
+  const w = Math.round(img.width * Math.abs(scaleX));
+  const h = Math.round(img.height * Math.abs(scaleY));
   ctx.save();
   ctx.imageSmoothingEnabled = false;
   if (alpha < 1) ctx.globalAlpha *= alpha;
   ctx.translate(Math.round(x), Math.round(y));
   if (rot !== 0) ctx.rotate(rot);
-  if (flipX) ctx.scale(-1, 1);
+  if (doFlipX || doFlipY) ctx.scale(doFlipX ? -1 : 1, doFlipY ? -1 : 1);
   ctx.drawImage(img, Math.round(-w * anchorX), Math.round(-h * anchorY), w, h);
   ctx.restore();
 }

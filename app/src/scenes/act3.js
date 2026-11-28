@@ -1386,19 +1386,56 @@ export function renderConfessionCloseup(ctx, octx, W, H, t, sprites, audio) {
     noelleSpr = sprites.get('noelle_pray', Math.floor(t * 5));
   }
 
-  // Softly shimmering inverted mirror reflection of Noelle on the lake surface beneath her feet!
+  // Softly shimmering truly-inverted mirror reflection of Noelle on the sunlit lake surface beneath her feet!
   if (noelleSpr) {
+    if (!renderConfessionCloseup._refBuf) {
+      const b = document.createElement('canvas');
+      b.width = 180;
+      b.height = 180;
+      renderConfessionCloseup._refBuf = b;
+      renderConfessionCloseup._refCtx = b.getContext('2d');
+    }
+    const buf = renderConfessionCloseup._refBuf;
+    const bctx = renderConfessionCloseup._refCtx;
+    const mid = 90;
+    const dw = Math.round(noelleSpr.width * 3.0);
+    const dh = Math.round(noelleSpr.height * 2.75);
+
+    bctx.setTransform(1, 0, 0, 1, 0, 0);
+    bctx.clearRect(0, 0, 180, 180);
+    bctx.imageSmoothingEnabled = false;
+    bctx.save();
+    bctx.translate(mid, 0);
+    bctx.scale(1, -1);
+    bctx.drawImage(noelleSpr, Math.round(-dw / 2), -dh, dw, dh);
+    bctx.restore();
+
+    // Subtle sunlit sky-blue mirror tint blending deeper into the lake
+    bctx.save();
+    bctx.globalCompositeOperation = 'source-atop';
+    const rg = bctx.createLinearGradient(0, 0, 0, dh);
+    rg.addColorStop(0.0, 'rgba(180, 238, 255, 0.25)');
+    rg.addColorStop(0.55, 'rgba(72, 168, 250, 0.45)');
+    rg.addColorStop(1.0, 'rgba(30, 120, 232, 0.72)');
+    bctx.fillStyle = rg;
+    bctx.fillRect(0, 0, 180, dh);
+    bctx.restore();
+
     ctx.save();
     ctx.beginPath();
     ctx.rect(0, feetY + 1, PW, PH - feetY);
     ctx.clip();
-    const refWave = Math.round(Math.sin(t * 3.2) * 1.5);
-    drawSpr(ctx, noelleSpr, cx + refWave, feetY + 66, 3.0, {
-      scaleX: 3.0,
-      scaleY: -2.75,
-      alpha: 0.34,
-    });
+    const sliceH = 2;
+    for (let ly = 0; ly < dh; ly += sliceH) {
+      const frac = ly / Math.max(1, dh);
+      const destY = Math.round(feetY + 2 + ly);
+      if (destY >= PH) break;
+      const wave = Math.round(Math.sin(t * 3.4 + ly * 0.22) * (0.8 + frac * 2.6));
+      ctx.globalAlpha = 0.46 * (1 - frac * 0.52);
+      ctx.drawImage(buf, 0, ly, 180, sliceH, Math.round(cx - mid + wave), destY, 180, sliceH);
+    }
     // Subtle shimmering horizontal sunlight scan-glints cutting lightly across the water reflection
+    ctx.globalAlpha = 1;
     ctx.fillStyle = 'rgba(232, 249, 255, 0.45)';
     for (let ry = feetY + 6; ry < PH - 6; ry += 8) {
       const rw = 26 + Math.round(Math.sin(t * 2.8 + ry * 0.25) * 12);

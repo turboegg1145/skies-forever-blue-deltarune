@@ -10,13 +10,19 @@ export class SpriteBank {
 
   async loadAll(manifest, assetBaseUrl = '/assets') {
     const entries = Object.entries(manifest);
-    const loadOne = (url) =>
+    const loadOne = (url, attempt = 0) =>
       new Promise((resolve, reject) => {
         const img = new Image();
         img.crossOrigin = 'anonymous';
         img.onload = () => resolve(img);
-        img.onerror = (e) => reject(new Error(`Failed to load ${url}`));
-        img.src = url;
+        img.onerror = () => {
+          if (attempt < 3) {
+            setTimeout(() => loadOne(url, attempt + 1).then(resolve, reject), 120 * (attempt + 1));
+          } else {
+            reject(new Error(`Failed to load ${url}`));
+          }
+        };
+        img.src = attempt > 0 ? `${url}?r=${attempt}` : url;
       });
 
     // Load in batches of 24 so Chrome stays snappy
